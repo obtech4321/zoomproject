@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+}
+
+.left-side{
+    display: flex;
+    justify-content: space-between;
+    background-color: #09133C;
+    padding-right: 20px;
+    color: #ffffff;
+
+}
+
+
+     /* media quer */
+@media(max-width:1038px){
+    .middle ul li{
+        display: none;
+    }
+} 
+
+@media(max-width:1024px){
+    .right-side ul li{
+        display: none;
+    }
+    .right .contact{
+        display: none;
+    }
+}     
+
+
+
+
+
+.middle{
+    
+    padding: 20px;
+    display: flex;
+    gap: 2em;
+    align-items: center;
+}
+.middle ul{
+    display: flex;
+    gap: 2em;
+}
+.middle ul a{
+    color: #ffffff;
+}
+.right-side{
+    display: flex;
+    gap: 1em;
+    align-items: center;
+}
+
+.meet a{
+    color: #ffffff;
+}
+.fa-chevron-down{
+    font-size: 0.7em;
+}
+.right-side ul{
+    display: flex;
+    gap: 2em;
+}
+.right-side ul li a{
+    color: #ffffff;
+}
+.right a{
+    /* border: 2px solid red; */
+    padding: 12px 30px;
+    border-radius: 10px;
+}
+.contact{
+    color: black;
+    background-color: #ffffff;
+}
+.sign{
+    color: #ffffff;
+    background-color: #093DAD;
+    font-size: 1.1em;
+}
+.fa-grid{
+    font-size: 3em;
+    border: 2px solid red;
+    color: #ffffff;
+}
+
+
+
+
+.middle-sect {
+    height: 100vh;
+    text-align: center;
+    padding: 0px 10px;
+    background-image: linear-gradient(to bottom,#12255F,#797AD6);
+}
+.middle-head a{
+    border-radius: 10px;
+    justify-content: center;
+    padding: 30px;
+    width: 100%;
+    background-image: linear-gradient(to top,#0634A4,#021866,#052F99);
+    align-items: center;
+    display: inline-flex;
+    gap: 4em;
+    color: #ffffff;
+}
+.middle-head .btn{
+    color: #ffffff;
+    background-image: linear-gradient(to right,#8347BF,#F63381);
+    padding: 8px 30px;
+    border-radius: 20px;
+}
+.middle-area{
+    margin-top: 70px;
+}
+.middle-area h1{
+    color: white;
+    font-size: 4em;
+}
+.middle-area p{
+    padding-top: 20px;
+    color: #ffffff;
+    font-size: 1.3em;
+}
+.middle-btn{
+
+    padding-top: 40px;
+}
+.middle-btn a{
+    padding: 15px;
+    border-radius: 10px;
+    /* border: 2px solid red; */
+}
+.exp{
+    background-color: #101857;
+    color: #ffffff;
+}
+.find{
+    color: #19205E;
+    background-color: #FFFFFF;
+}
